@@ -1,0 +1,1 @@
+py -m streamlit run chicken_st.py
