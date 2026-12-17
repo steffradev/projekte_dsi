@@ -1,6 +1,6 @@
 # Projekte – Weiterbildung Data Science
 
-Dieses Repository enthält meine Übungsprojekte aus der Weiterbildung
+Dieses Repository enthält Übungsprojekte aus der Weiterbildung
 Daten- und Prozessanalyse mit Python beim Data Science Institute, Berlin, von 08/2026 bis 01/2027.
 
 ## Projekte
