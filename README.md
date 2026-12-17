@@ -6,5 +6,5 @@ Daten- und Prozessanalyse mit Python beim Data Science Institute, Berlin, von 08
 ## Projekte
 | Nr. | Projekt | Thema | Technologien |
 |-----|---------|-------|--------------|
-| 1 | [Python_Excel](01_python_excel/) | Datengenerierung in Python, Dashboard in Excel | python, powerQuery, excel| 
+| 1 | [Python_Excel](01_python_excel/) | Datengenerierung in Python, Dashboard in Excel | python, excel| 
 | 2 | [Statistik_EDA](02_statistik_eda/) | Auswertung mit Pandas, Visualisierung mit Streamlit | pandas, streamlit| 
